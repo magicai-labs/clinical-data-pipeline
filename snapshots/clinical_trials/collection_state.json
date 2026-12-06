@@ -1,40 +1,39 @@
 {
   "schema_version": 3,
   "source": "pubchem",
-  "last_collected_at": "2026-12-05T15:04:37Z",
-  "last_changed_at": "2026-12-05T15:04:37Z",
+  "last_collected_at": "2026-12-06T14:57:00Z",
+  "last_changed_at": "2026-12-06T14:57:00Z",
   "latest_file": "snapshots/clinical_trials/latest/trials/manifest.json",
-  "latest_checksum": "a33401aea3069de0a05bbcff335fd4836b4f236d20e47ea579bcfa3a75cdac94",
+  "latest_checksum": "d49b67f982bf820627efba3dc5d1907483ae8b500eb03dbb33563c847f506dcb",
   "latest_row_count": 347312,
   "history_count": 143,
   "last_pruned_count": 3,
-  "latest_snapshot": "snapshots/clinical_trials/history/20261205T150437Z/trials/manifest.json",
+  "latest_snapshot": "snapshots/clinical_trials/history/20261206T145700Z/trials/manifest.json",
   "history_counts": {
     "trials": 143,
     "compounds": 138,
-    "trials_compact": 101
+    "trials_compact": 100
   },
   "changed_assets": [
     "trials",
-    "compounds",
-    "trials_compact"
+    "compounds"
   ],
   "assets": {
     "trials": {
       "latest_file": "snapshots/clinical_trials/latest/trials/manifest.json",
-      "latest_checksum": "a33401aea3069de0a05bbcff335fd4836b4f236d20e47ea579bcfa3a75cdac94",
+      "latest_checksum": "d49b67f982bf820627efba3dc5d1907483ae8b500eb03dbb33563c847f506dcb",
       "latest_row_count": 347312,
       "latest_manifest": "snapshots/clinical_trials/latest/trials/manifest.json",
       "shard_count": 32,
-      "latest_snapshot": "snapshots/clinical_trials/history/20261205T150437Z/trials/manifest.json"
+      "latest_snapshot": "snapshots/clinical_trials/history/20261206T145700Z/trials/manifest.json"
     },
     "compounds": {
       "latest_file": "snapshots/clinical_trials/latest/compounds/manifest.json",
-      "latest_checksum": "08eff250bbfef7555b1d3aee2d40701c65d669651208be48da4f53af801841a2",
+      "latest_checksum": "7909c4cbfe7053b4e96cd3cf8b7037ab0c84c8458c65f35eb5ff4bf211df25e5",
       "latest_row_count": 13202,
       "latest_manifest": "snapshots/clinical_trials/latest/compounds/manifest.json",
       "shard_count": 32,
-      "latest_snapshot": "snapshots/clinical_trials/history/20261205T150437Z/compounds/manifest.json"
+      "latest_snapshot": "snapshots/clinical_trials/history/20261206T145700Z/compounds/manifest.json"
     },
     "trials_compact": {
       "latest_file": "snapshots/clinical_trials/latest/trials_compact/manifest.json",
