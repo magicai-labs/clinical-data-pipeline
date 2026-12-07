@@ -1,237 +1,237 @@
 {
   "schema_version": 1,
   "asset": "trials",
-  "generated_at": "2026-12-06T14:57:00Z",
+  "generated_at": "2026-12-07T16:43:05Z",
   "format": "json-array",
   "compression": null,
   "shard_strategy": "cid_modulo",
   "shard_count": 32,
   "row_count": 347312,
-  "source_sha256": "d49b67f982bf820627efba3dc5d1907483ae8b500eb03dbb33563c847f506dcb",
+  "source_sha256": "6f2a0509d7bd9035fc5fbfe1ebdd96d0150a3557328364b1c4292074cca82c28",
   "shards": [
     {
       "index": 0,
       "path": "shard-000.json",
       "rows": 12519,
-      "bytes": 11873649,
-      "sha256": "5ca3ed027ba3e1e3d026319e0861eaa69bdcc2f59eb86e7e6b1d027948d5f1a3"
+      "bytes": 12075666,
+      "sha256": "82614006c6893a7b81af4bcace86cd06af1efaa5b90bae87fcd1611f2814b373"
     },
     {
       "index": 1,
       "path": "shard-001.json",
       "rows": 11012,
-      "bytes": 10304000,
-      "sha256": "599d32b87883ca5646df6e3cb6ea94aa554ddc4c84ee90d815ac025b77ad480a"
+      "bytes": 10442973,
+      "sha256": "44878307dcca7908c7ca27e15cfebae014f03001327c98cbaba6661632f74568"
     },
     {
       "index": 2,
       "path": "shard-002.json",
       "rows": 7831,
-      "bytes": 7630303,
-      "sha256": "a71c2e987206de3bfd6e869aa409685980b09342a6ea2811b7fdfecdadbdcb49"
+      "bytes": 7727416,
+      "sha256": "3e08710f2457ff0abde1765a73ae9060e829bea6bbf6b3b65608f1cbc5eb5323"
     },
     {
       "index": 3,
       "path": "shard-003.json",
       "rows": 11502,
-      "bytes": 11704699,
-      "sha256": "f5d1bc69f9db7956ac4203b1f5a9d9ad3b7801ccad5c381fbf317b1fcf7b312f"
+      "bytes": 11866501,
+      "sha256": "002add7a1ecc494dd82fef2a7523b161acb1ac36c329d838b31e9d2e610d8e0a"
     },
     {
       "index": 4,
       "path": "shard-004.json",
       "rows": 12259,
-      "bytes": 11850883,
-      "sha256": "7ea6ff1701548615a9b3d96a5791cd9eba628329e4102d93fa50556f0b51b63a"
+      "bytes": 12015457,
+      "sha256": "76e4868c9e1ba365355f0a563b322ca732343e15d7f814304da10493f3dc1466"
     },
     {
       "index": 5,
       "path": "shard-005.json",
       "rows": 7104,
-      "bytes": 6806614,
-      "sha256": "649300020fc2aba8a3862334296d764e0aa8d65e75db0838ca02403431d434ca"
+      "bytes": 6930204,
+      "sha256": "d12c974bcbaea345b83afdcce5ee4244ec6ca4cc69cb778cd49b9bb4c9ca23d4"
     },
     {
       "index": 6,
       "path": "shard-006.json",
       "rows": 14126,
-      "bytes": 14389940,
-      "sha256": "54180bf0cfe8a85c17a32a6832dca8f259fdd6c6ff0831e26acb7129918fad88"
+      "bytes": 14449340,
+      "sha256": "94d86541b68df92b05d4d8371a76e2fb147edb95fedb8d9d9deaeef17d1938aa"
     },
     {
       "index": 7,
       "path": "shard-007.json",
       "rows": 8255,
-      "bytes": 7559951,
-      "sha256": "9dd6275ad6b7b0a4b964a215aba8b1526f09fa9ae4dc9cb77a75378bfca505d5"
+      "bytes": 7669912,
+      "sha256": "488839aa4c5ddb680b387a74078aaa904e132f634ba62cd94f3ff45c1da8bd98"
     },
     {
       "index": 8,
       "path": "shard-008.json",
       "rows": 7697,
-      "bytes": 7049327,
-      "sha256": "9e2ebec520ec92c84e5b0ff0c5afeb48cec36a826553e77dfadbd85331f46357"
+      "bytes": 7170265,
+      "sha256": "35c7b046ac979fdf91d9736e39a08843928e931a821e01cb1b6a257a4d0146c3"
     },
     {
       "index": 9,
       "path": "shard-009.json",
       "rows": 10235,
-      "bytes": 9889358,
-      "sha256": "f97da9d6f911c92338674dac9268e241922f5b70a0773f7cabb3c5728a3c5ce6"
+      "bytes": 10111535,
+      "sha256": "5df993636c05d91aacc3700a056c826768a1909f55243dfbbda43ff7562fc114"
     },
     {
       "index": 10,
       "path": "shard-010.json",
       "rows": 10612,
-      "bytes": 9452025,
-      "sha256": "36fd35aeae0022284f3ec0c34b363936961c7b50392b86cdcdad93ab27453e35"
+      "bytes": 9723253,
+      "sha256": "9ba93a049eba23a91c70cf928650f012da195142ba909bbbdf726668690dc689"
     },
     {
       "index": 11,
       "path": "shard-011.json",
       "rows": 11102,
-      "bytes": 11213241,
-      "sha256": "315f5217fc335cf70423506f94ee21946fdd66407097a3d57b702dc39762f358"
+      "bytes": 11407037,
+      "sha256": "5d588b9ca9f4d926b79f358b03b7af97a7747c6cd817ee87f3563198a6213e77"
     },
     {
       "index": 12,
       "path": "shard-012.json",
       "rows": 10561,
-      "bytes": 10357471,
-      "sha256": "7cfd3373924f3fb88fcc2ca8061fe77b4f006edd3388859e7804831895fb8d72"
+      "bytes": 10395518,
+      "sha256": "b8977ae4b8c7732ff4cdf428c82adda9f0e1e22c1ec4284df4d2fba73cde50a9"
     },
     {
       "index": 13,
       "path": "shard-013.json",
       "rows": 13467,
-      "bytes": 11997192,
-      "sha256": "9bb130503aacb0c8621dd02ff00ae3cd7d9efb63b2a757fa60ebde061b6dbdb2"
+      "bytes": 12314606,
+      "sha256": "75aa7549963b4ce54f156c8c268baf13d3864f4ecf06764c2e10c9ce0b4dd4ef"
     },
     {
       "index": 14,
       "path": "shard-014.json",
       "rows": 15296,
-      "bytes": 16128890,
-      "sha256": "008b445ad0ad56931c2d356e2cbea3a14b990d8432bba6eaccdbbae1759c2c1b"
+      "bytes": 16194544,
+      "sha256": "00a76ad6463f101eb3f2be418a3dd1717771fbc38afa3cdb8983d5b725465a27"
     },
     {
       "index": 15,
       "path": "shard-015.json",
       "rows": 14356,
-      "bytes": 13088045,
-      "sha256": "56a1e3e40289d72bf48e78045bd0c3d0215a454f01c0868c530fc18d4d4c8dd7"
+      "bytes": 13623399,
+      "sha256": "25e7010829c81a016ae765ba798dff6f240d2c9c52505442f994e1829dc1c541"
     },
     {
       "index": 16,
       "path": "shard-016.json",
       "rows": 6843,
-      "bytes": 6478706,
-      "sha256": "ecb26ba01e8046d8efb63e3fc08ee2f88daf6af7a0359d3f3fdb855a02bd6452"
+      "bytes": 6579851,
+      "sha256": "771fd9a397076ad49ab934f0a4f4ad85fc6664d26cf05d8eccdb76039a82a2ba"
     },
     {
       "index": 17,
       "path": "shard-017.json",
       "rows": 8330,
-      "bytes": 7759352,
-      "sha256": "7b575729d773e6c6ab7d564d408d6d41d18b173e8763ab8f140a460127625510"
+      "bytes": 8048620,
+      "sha256": "63beb0e1a65137ecdf0c17b2cf3bc50be66742f18b26ace4c3700fb9e5f00de3"
     },
     {
       "index": 18,
       "path": "shard-018.json",
       "rows": 14139,
-      "bytes": 12330978,
-      "sha256": "8dfb7650688dd54cbbc510c57afe4004918728a8f19bbeaa77d30cb69db50d65"
+      "bytes": 12967488,
+      "sha256": "d78a7077bfa11a6b62ba017f95e0615a1885014a7decafd516f314070753ffc7"
     },
     {
       "index": 19,
       "path": "shard-019.json",
       "rows": 10456,
-      "bytes": 9777187,
-      "sha256": "adccb0e68a9216c4eff81868f4be278dce130551ab82d604bd2d581a10ebc26e"
+      "bytes": 9904624,
+      "sha256": "57746f7b82c94ac5e8d7ab2d846bf0ec11301e7657270e9922db17cbfa619e79"
     },
     {
       "index": 20,
       "path": "shard-020.json",
       "rows": 8603,
-      "bytes": 8158195,
-      "sha256": "257d3bdb7c38276651575fac923a9c3a786d39f86f061088b3f088d3cb785b94"
+      "bytes": 8229764,
+      "sha256": "343b694c8a1bcacb6e3abaeecc21532dcc5e8ae9fb8bd38fda4e23158c362708"
     },
     {
       "index": 21,
       "path": "shard-021.json",
       "rows": 8338,
-      "bytes": 8006130,
-      "sha256": "13639c30f2da4e7e8abb82c79ae3562c7bb878d5958b722f626cf0bb69a93055"
+      "bytes": 8124851,
+      "sha256": "5593591570ce87e82c665803f27d36188a282e5f3efa6e21463a4f037e76a86e"
     },
     {
       "index": 22,
       "path": "shard-022.json",
       "rows": 12570,
-      "bytes": 11667035,
-      "sha256": "3f3b20a65928547556ac9494054054a43f37245fa1e02cfaeaa815d91100abe3"
+      "bytes": 12076889,
+      "sha256": "d6cd848272e42d8b25ba1a4c80cbc6e9bc09ba7e05bf7e2a1e44e8bad14e46d3"
     },
     {
       "index": 23,
       "path": "shard-023.json",
       "rows": 9679,
-      "bytes": 9994279,
-      "sha256": "8fa0ad6372bebde556903cc82c959f81f7b0c5f5cf99e8e848cd861c288b7a49"
+      "bytes": 10061450,
+      "sha256": "2dc7794a1bf1249130d1da66213d66c3dd1b3d6303f78cd5e83b2e52389c6bfe"
     },
     {
       "index": 24,
       "path": "shard-024.json",
       "rows": 9692,
-      "bytes": 8668852,
-      "sha256": "29786394a0c39c25e91fce129f01f38945522bcc2b3838ac90c8c622b6f14c7b"
+      "bytes": 8904558,
+      "sha256": "9c92cf93cd7da7013f8a81ba56e68ca071c0fcf6ea31b33c2092a4b70a7b886b"
     },
     {
       "index": 25,
       "path": "shard-025.json",
       "rows": 13844,
-      "bytes": 12441069,
-      "sha256": "e6a45fc1275782159a7e2daf9dadbd85e34bce7642706b62b861dfe9579252a0"
+      "bytes": 12727640,
+      "sha256": "075f86ac641ecbaa6fbefa3bce065831f1863078a55c0be9c2dad55800a2b144"
     },
     {
       "index": 26,
       "path": "shard-026.json",
       "rows": 11152,
-      "bytes": 13053517,
-      "sha256": "698f2ab462a47ee4c98f5aeb6d53df428bd77178f2ae4a982afe29e6a11e696c"
+      "bytes": 12036650,
+      "sha256": "8bc43b82f51fb9ad31eb4fc2b0a0b335e079ea5987af32843ff26e0c3ad2c692"
     },
     {
       "index": 27,
       "path": "shard-027.json",
       "rows": 15310,
-      "bytes": 14127564,
-      "sha256": "7fce3ada0e58cf41e42d9d3ef699d0de073132c8e0d8d172af318393fff90239"
+      "bytes": 14557026,
+      "sha256": "6cfb4d779987faf28bd0b013a075e67044059a2d4290c049ae7efe800fa29bdd"
     },
     {
       "index": 28,
       "path": "shard-028.json",
       "rows": 10745,
-      "bytes": 10148848,
-      "sha256": "bda6d8be62da95bac131c55ed314c1485e79b5e1c0e863a2b94ced3eba450b9d"
+      "bytes": 10272492,
+      "sha256": "81541725d292567803aeaba0a952ccf0581bb9768cd8709a92cd42f49d0075ed"
     },
     {
       "index": 29,
       "path": "shard-029.json",
       "rows": 11117,
-      "bytes": 11323759,
-      "sha256": "e073067f7494b3ed483bec0bc9f6dfa7bf9e931d7b652e5afd833932729f1b19"
+      "bytes": 11435088,
+      "sha256": "92cdbdb303a1f8772c5cf904799481be10b59647c749d569ce31087f78bec5a2"
     },
     {
       "index": 30,
       "path": "shard-030.json",
       "rows": 8652,
-      "bytes": 7791042,
-      "sha256": "e979ac97f5343b99f069839a7f2b949ba3842e56cd37e88b0c3f0651458578df"
+      "bytes": 7804177,
+      "sha256": "67e25f21af10ff91a36db71b39a58cec82dabae1a381684d2aaddb771d9f803f"
     },
     {
       "index": 31,
       "path": "shard-031.json",
       "rows": 9908,
-      "bytes": 8894841,
-      "sha256": "f11d34d0af6b62b663099ca79e5fe3c350e4a8ec59b170c37a9b4dfae08c7dfb"
+      "bytes": 9019213,
+      "sha256": "3d121fc699995303332766d7d5999431b9e47125000aa26d0412d25e6935c493"
     }
   ]
 }
