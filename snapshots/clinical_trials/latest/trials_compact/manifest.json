@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "asset": "trials_compact",
-  "generated_at": "2026-12-08T16:01:22Z",
+  "generated_at": "2026-12-09T19:17:47Z",
   "format": "json-array",
   "compression": null,
   "shard_strategy": "cid_modulo",
