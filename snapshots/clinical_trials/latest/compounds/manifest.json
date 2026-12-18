@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "asset": "compounds",
-  "generated_at": "2026-12-17T11:48:38Z",
+  "generated_at": "2026-12-18T11:40:16Z",
   "format": "json-array",
   "compression": null,
   "shard_strategy": "cid_modulo",
