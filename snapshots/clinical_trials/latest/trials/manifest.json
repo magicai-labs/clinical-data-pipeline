@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "asset": "trials",
-  "generated_at": "2026-12-19T10:50:38Z",
+  "generated_at": "2026-12-20T11:23:21Z",
   "format": "json-array",
   "compression": null,
   "shard_strategy": "cid_modulo",
   "shard_count": 32,
   "row_count": 348078,
-  "source_sha256": "ded4d4e647b74a760d281855e75efbe82419b892438ba563dc853af9a995a87a",
+  "source_sha256": "5dfd72690e5f12a23bb1b1f37b14e185d0b9b020f4e3d913f946ec94524f5562",
   "shards": [
     {
       "index": 0,
@@ -216,8 +216,8 @@
       "index": 29,
       "path": "shard-029.json",
       "rows": 11129,
-      "bytes": 11333193,
-      "sha256": "223c06e68c0efb0aab1e40a5082f71cb0a6bc5e217edee8b8c47f2b796456f8d"
+      "bytes": 11333260,
+      "sha256": "abd0e8b9f1b373979245b48c4b682787542b2e8a568cf9f764789cf60ef06f39"
     },
     {
       "index": 30,

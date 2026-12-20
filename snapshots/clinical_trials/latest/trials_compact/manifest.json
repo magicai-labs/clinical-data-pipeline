@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "asset": "trials_compact",
-  "generated_at": "2026-12-19T10:50:38Z",
+  "generated_at": "2026-12-20T11:23:21Z",
   "format": "json-array",
   "compression": null,
   "shard_strategy": "cid_modulo",
   "shard_count": 32,
   "row_count": 348078,
-  "source_sha256": "95082afd5f113137c2130944ffab7ebbd25d2f9f9b22b4b14a7f3a4252ae6ed5",
+  "source_sha256": "1a65f60353d85a7c041b53157fc13ae56ce7867af4e725e7b2cc0784581e694d",
   "shards": [
     {
       "index": 0,
