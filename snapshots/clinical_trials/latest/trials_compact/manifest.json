@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "asset": "trials_compact",
-  "generated_at": "2026-12-28T16:12:12Z",
+  "generated_at": "2026-12-29T16:24:03Z",
   "format": "json-array",
   "compression": null,
   "shard_strategy": "cid_modulo",
   "shard_count": 32,
-  "row_count": 352614,
-  "source_sha256": "3f7ddf84fc7336ed530132f1e11cfe45007b51185c4c57e0b32178bdb7fab4f5",
+  "row_count": 352615,
+  "source_sha256": "087b5d1367c9c8d41f11852ed44e49222dbd514008784d203cd127121afd1e37",
   "shards": [
     {
       "index": 0,
@@ -35,7 +35,7 @@
       "path": "shard-003.json",
       "rows": 11613,
       "bytes": 7106463,
-      "sha256": "d86ef6cbf7342085890deb98ab3f62c2c0b4747b13e59d529340ba20b7f543a0"
+      "sha256": "1ffc6646e66eed01238a95195c1ca6ac0b17924b258f225e543846f96bf52418"
     },
     {
       "index": 4,
@@ -105,14 +105,14 @@
       "path": "shard-013.json",
       "rows": 13582,
       "bytes": 8298064,
-      "sha256": "b7740f800b4b6c0e26d2691b565c1d2c98d86d9db7a0fc46cf0151641a9979a0"
+      "sha256": "319f1ce38d3b06011ba41aca45ff9c2f59a18eac8340a3f349c03887fc7ba435"
     },
     {
       "index": 14,
       "path": "shard-014.json",
       "rows": 15419,
       "bytes": 9818432,
-      "sha256": "cc607b54c747a22b50532ecd1ec563f858c313e972b0e44867906c6a51d19a8b"
+      "sha256": "7a19fbe2a9331242efb5b8267e0a116ae467c0764acebc06e1b75dcd00d7c918"
     },
     {
       "index": 15,
@@ -140,7 +140,7 @@
       "path": "shard-018.json",
       "rows": 14330,
       "bytes": 8718657,
-      "sha256": "8eb83a4b4a7e725672f6ab17314429ab155b9b671df00779d3b9112bc8577117"
+      "sha256": "82faa3ee1e962fede966fffb3af2371fea24856330ddcd0370c6abb702591911"
     },
     {
       "index": 19,
@@ -189,14 +189,14 @@
       "path": "shard-025.json",
       "rows": 14044,
       "bytes": 8579002,
-      "sha256": "2c0b9ae8a09c8c5f5d1cff2ad45a581eeebdefadab6428446da440a3e9538796"
+      "sha256": "79f3edbebf5c229af0a36ae1896e6e231db05d1d6710a82d195c5cacfd1b713c"
     },
     {
       "index": 26,
       "path": "shard-026.json",
-      "rows": 12660,
-      "bytes": 8008561,
-      "sha256": "18056fc505fad3fdb51e6fe9742041475a7a38f7c7c732144a79cdd5d0200c08"
+      "rows": 12661,
+      "bytes": 8009070,
+      "sha256": "7ae074ef1d9a6a9bc6f3cbd79f6a81e50f7be3de3f074e47b1e7b68ac6ebed78"
     },
     {
       "index": 27,
